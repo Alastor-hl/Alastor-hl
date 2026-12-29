@@ -1,6 +1,9 @@
 ### Hi there
 
-I have been creating web applications for some time
+I have been creating web applications for some time, specially: 
+- frontend (Vite, Native React, HTML, CSS)
+- backend for frontend (Next.js, express, python)
+- backend (express, AWS, Azure, SQL & NoSQL)
 
 <hr>
 
